@@ -2,6 +2,14 @@
 
 A Python job feed and REST API built for the Beep Backend Engineering hiring assignment using 325 fictional job posts.
 
+## Live Deployment
+
+- Backend: https://beep-backend-assignment-1.onrender.com/
+- Swagger: https://beep-backend-assignment-1.onrender.com/docs
+- Search API: https://beep-backend-assignment-1.onrender.com/jobs?city=Pune&q=analyst
+
+Hosted on Render Free. Initial requests after inactivity may be delayed.
+
 ## Bugs Fixed
 
 - Case-sensitive city alias normalization.

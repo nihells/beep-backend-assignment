@@ -86,4 +86,4 @@ and reported actual errors and outputs during implementation.
 
 - Hidden evaluation tests have not been verified.
 
-- Public deployment is pending.
+- Deployed on Render Free; initial requests may have cold-start delays.

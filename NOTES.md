@@ -7,4 +7,4 @@
 - Discarded case-sensitive matching and unnecessary database complexity.
 - Preserved all original tests and added 11 search and API tests.
 - Local results: 14 passed, 0 failed; one HTTPX deprecation warning remains.
-- Hidden tests are unverified; public deployment is pending.
+- Hidden tests are unverified; Render deployment and live search verified.
